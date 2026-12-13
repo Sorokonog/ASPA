@@ -1,6 +1,6 @@
 # Сводный список литературы
 
-[Таблица цитирования](CITATIONS.tsv) · 128 работ · 20 PDF. Первый проход охватывает прежние обсуждения. Второй включает библиографии и тематический поиск. [Карта покрытия](COVERAGE.md).
+[Таблица цитирования](CITATIONS.tsv) · 129 работ · 20 PDF. Первый проход охватывает прежние обсуждения. Второй включает библиографии и тематический поиск. [Карта покрытия](COVERAGE.md).
 
 Первая сверка, 13 декабря 2026 г. Код слева совпадает с ключом BibLaTeX. В каждой группе работа указана один раз. [Сомнительные записи и другие упоминания](#требуют-проверки) идут отдельно.
 
@@ -289,6 +289,10 @@
 - `Aspa128` Mori, Wataru · Ueda, Jun · Ogasawara, Tsukasa (2010). **A 1-d.o.f. Dynamic Pitching Robot That Independently Controls Velocity, Angular Velocity and Direction of a Ball**. Advanced Robotics. [DOI](https://doi.org/10.1163/016918610x493679) — Aspa075 [27].
 
 - `Aspa129` Liu, Yang · Billard, Aude (2024). **Tube Acceleration: Robust Dexterous Throwing Against Release Uncertainty**. IEEE Transactions on Robotics. [DOI](https://doi.org/10.1109/TRO.2024.3386391) [текст](https://darko-project.eu/wp-content/uploads/papers/2024/Tube_Acceleration_Robust_Dexterous_Throwing_Against_Release_Uncertainty.pdf) — тематический поиск.
+
+## Дополнение по терминальным условиям
+
+- `Aspa131` Zentgraf, P. (2023). **Non-Rest to non-Rest Reference Slews for Agile Imaging Satellites With LQ-minimized Angular Momentum**. AIAA SCITECH. [DOI](https://doi.org/10.2514/6.2023-2173) · [Текст](https://www.th-rosenheim.de/fileadmin/fakultaeten/ing/Bilder/01_Fakultaet_allgemein/Mitarbeiter-Innen/Prof._Dr.-Ing._Peter_Zentgraf__M.Sc/Veroeffentlichungen/NonRestToNonRestReferenceSlews_Zentgraf_SciTech_Jan2023.pdf). Методическая аналогия по параметризации краевых условий.
 
 ## Требуют проверки
 
