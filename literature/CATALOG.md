@@ -1,6 +1,6 @@
 # Сводный список литературы
 
-[Таблица цитирования](CITATIONS.tsv) · 129 работ · 20 PDF. Первый проход охватывает прежние обсуждения. Второй включает библиографии и тематический поиск. [Карта покрытия](COVERAGE.md).
+[Таблица цитирования](CITATIONS.tsv) · 130 работ · 20 PDF. Первый проход охватывает прежние обсуждения. Второй включает библиографии и тематический поиск. [Карта покрытия](COVERAGE.md).
 
 Первая сверка, 13 декабря 2026 г. Код слева совпадает с ключом BibLaTeX. В каждой группе работа указана один раз. [Сомнительные записи и другие упоминания](#требуют-проверки) идут отдельно.
 
@@ -293,6 +293,8 @@
 ## Дополнение по терминальным условиям
 
 - `Aspa131` Zentgraf, P. (2023). **Non-Rest to non-Rest Reference Slews for Agile Imaging Satellites With LQ-minimized Angular Momentum**. AIAA SCITECH. [DOI](https://doi.org/10.2514/6.2023-2173) · [Текст](https://www.th-rosenheim.de/fileadmin/fakultaeten/ing/Bilder/01_Fakultaet_allgemein/Mitarbeiter-Innen/Prof._Dr.-Ing._Peter_Zentgraf__M.Sc/Veroeffentlichungen/NonRestToNonRestReferenceSlews_Zentgraf_SciTech_Jan2023.pdf). Методическая аналогия по параметризации краевых условий.
+
+- `Aspa132` Izumi, T., Hitaka, Y. (1993). **Control of a Hitting Velocity and Direction for a Hammering Robot Using a Flexible Link**. Journal of the Robotics Society of Japan, 11(3), 436–443. [DOI](https://doi.org/10.7210/jrsj.11.436) · [PDF на японском](https://www.jstage.jst.go.jp/article/jrsj1983/11/3/11_3_436/_pdf/-char/ja) · [Разбор](07_throwing.md#контактная-операция).
 
 ## Требуют проверки
 
