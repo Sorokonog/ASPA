@@ -1,6 +1,6 @@
 # Сводный список литературы
 
-[Таблица цитирования](CITATIONS.tsv) · 172 работы · 20 PDF. Первый проход охватывает прежние обсуждения. Второй включает библиографии и тематический поиск. [Карта покрытия](COVERAGE.md).
+[Таблица цитирования](CITATIONS.tsv) · 179 работ · 20 PDF. Первый проход охватывает прежние обсуждения. Второй включает библиографии и тематический поиск. [Карта покрытия](COVERAGE.md).
 
 Первая сверка, 13 декабря 2026 г. Код слева совпадает с ключом BibLaTeX. В каждой группе работа указана один раз. [Сомнительные записи и другие упоминания](#требуют-проверки) идут отдельно.
 
@@ -358,6 +358,18 @@
 - `Aspa171` Muster, Krämer, Bertram (2020). **Trajektorienplanung für einen strukturelastischen Leichtbauroboter mit mehreren Schwingungsebenen**. IFToMM D-A-CH. [DOI](https://doi.org/10.17185/duepublico/71195) · [PDF](https://duepublico2.uni-due.de/servlets/MCRFileNodeServlet/duepublico_derivate_00071257/IFToMM_D-A-CH_2020_paper_15.pdf)
 - `Aspa173` Malzahn, Phung, Bertram (2012). **A Multi-Link-Flexible Robot Arm Catching Thrown Balls**. 7th German Conference on Robotics.
 - `Aspa174` Malzahn (2008). **Modellierung und Regelung eines mehrgliedrigen elastischen Roboterarms**. TU Dortmund.
+
+## Disney Research и ETH Zürich
+
+[Разбор статей, видео и отдельный список патентных документов](DISNEY.md).
+
+- `Aspa175` Hoshyari, Xu, Knoop, Coros, Bächer (2019). **Vibration-Minimizing Motion Retargeting for Robotic Characters**. ACM Transactions on Graphics. [DOI](https://doi.org/10.1145/3306346.3323034) · [PDF](https://la.disneyresearch.com/wp-content/uploads/VibSupPaper_2.pdf)
+- `Aspa176` Grandia, Knoop, Hopkins, Wiedebach, Bishop, Pickles, Müller, Bächer (2024). **Design and Control of a Bipedal Robotic Character**. Robotics: Science and Systems. [DOI](https://doi.org/10.15607/RSS.2024.XX.103) · [PDF](https://la.disneyresearch.com/wp-content/uploads/BD_X_paper.pdf)
+- `Aspa177` Serifi, Grandia, Knoop, Gross, Bächer (2024). **VMP: Versatile Motion Priors for Robustly Tracking Motion on Physical Characters**. Computer Graphics Forum. [DOI](https://doi.org/10.1111/cgf.15175) · [PDF](https://la.disneyresearch.com/wp-content/uploads/VMP_paper.pdf)
+- `Aspa178` Alegre, Serifi, Grandia, Müller, Knoop, Bächer (2025). **AMOR: Adaptive Character Control through Multi-Objective Reinforcement Learning**. ACM SIGGRAPH Conference Papers. [DOI](https://doi.org/10.1145/3721238.3730656) · [PDF](https://la.disneyresearch.com/wp-content/uploads/AMOR-Paper_Disney-Research_SIGGRAPH-2025.pdf)
+- `Aspa179` Müller, Knoop, Mylonopoulos, Serifi, Hopkins, Grandia, Bächer (2026). **Olaf: Bringing an Animated Character to Life in the Physical World**. IEEE Robotics and Automation Letters. [DOI](https://doi.org/10.1109/LRA.2026.3685938) · [PDF](https://la.disneyresearch.com/wp-content/uploads/Olaf-Website-1.pdf)
+- `Aspa180` Bächer, Knoop, Schumacher (2021). **Design and Control of Soft Robots Using Differentiable Simulation**. Current Robotics Reports. [DOI](https://doi.org/10.1007/s43154-021-00052-7) · [PDF](https://www.baecher.info/assets/pdf/Bacher2021.pdf)
+- `Aspa181` Grandia, Farshidian, Knoop, Schumacher, Hutter, Bächer (2023). **DOC: Differentiable Optimal Control for Retargeting Motions onto Legged Robots**. ACM Transactions on Graphics. [DOI](https://doi.org/10.1145/3592454) · [PDF](https://la.disneyresearch.com/wp-content/uploads/DOC_paper.pdf)
 
 ## Требуют проверки
 
