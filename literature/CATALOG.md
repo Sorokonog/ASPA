@@ -1,4 +1,6 @@
-# Сводный список ранее обсуждавшихся работ
+# Сводный список литературы
+
+[Таблица цитирования](CITATIONS.tsv) · 128 работ · 20 PDF. Первый проход охватывает прежние обсуждения. Второй включает библиографии и тематический поиск. [Карта покрытия](COVERAGE.md).
 
 Первая сверка, 13 декабря 2026 г. Код слева совпадает с ключом BibLaTeX. В каждой группе работа указана один раз. [Сомнительные записи и другие упоминания](#требуют-проверки) идут отдельно.
 
@@ -184,6 +186,109 @@
 - `Aspa078` (Ч) Etxebarria, V. · Sanz, A. · Lizarraga, I. (2005). **Control of a Lightweight Flexible Robotic Arm Using Sliding Modes**. International Journal of Advanced Robotic Systems. [текст](https://arxiv.org/pdf/cs/0601054)
 
 - `Aspa083` (Р) Aarts, R. G. K. M. · Jonker, J. B. (2001). **Efficient dynamic simulation of flexible link manipulators with PID control**. ASME DETC. [карточка](https://research.utwente.nl/en/publications/efficient-dynamic-simulation-of-flexible-link-manipulators-with-p/)
+
+## Второй проход по библиографиям и уточняющим запросам
+
+[Покрытие плана](COVERAGE.md). После каждой записи указано, откуда она взята. Числа после «поз.» обозначают порядковое место в выгрузке Crossref, которое может отличаться от нумерации печатного списка.
+
+### Моделирование и редукция
+
+- `Aspa086` Dwivedy, Santosha Kumar · Eberhard, Peter (2006). **Dynamic analysis of flexible manipulators, a literature review**. Mechanism and Machine Theory. [DOI](https://doi.org/10.1016/j.mechmachtheory.2006.01.014) — Aspa003 поз. 32, Aspa042 поз. 29, Aspa034 поз. 3, Aspa011 поз. 1, Aspa012 поз. 5, Aspa038 поз. 6, Aspa054 поз. 8.
+
+- `Aspa087` De Luca, A. · Siciliano, B. (1991). **Closed-form dynamic model of planar multilink lightweight robots**. IEEE Transactions on Systems, Man, and Cybernetics. [DOI](https://doi.org/10.1109/21.108300) — Aspa034 поз. 79, Aspa052 поз. 5, Aspa062 поз. 8.
+
+- `Aspa088` Usoro, P. B. · Nadira, R. · Mahil, S. S. (1986). **A Finite Element/Lagrange Approach to Modeling Lightweight Flexible Manipulators**. Journal of Dynamic Systems, Measurement, and Control. [DOI](https://doi.org/10.1115/1.3143768) — Aspa034 поз. 86, Aspa036 поз. 30, Aspa046 поз. 29.
+
+- `Aspa089` Theodore, Rex J. · Ghosal, Ashitava (1995). **Comparison of the Assumed Modes and Finite Element Models for Flexible Multilink Manipulators**. The International Journal of Robotics Research. [DOI](https://doi.org/10.1177/027836499501400201) [текст](https://mecheng.iisc.ac.in/~asitava/ijrr95.pdf) — Aspa034 поз. 85, Aspa053 поз. 14, Aspa052 поз. 10, Aspa036 поз. 28, Aspa044 поз. 9.
+
+- `Aspa090` Truckenbrodt, A. (1981). **Truncation Problems in the Dynamics and Control of Flexible Mechanical Systems**. IFAC Proceedings Volumes. [DOI](https://doi.org/10.1016/s1474-6670(17)63751-0) — Aspa075 [29].
+
+- `Aspa091` Deshan Meng · Yu She · Wenfu Xu · Weining Lu · Bin Liang (2018). **Dynamic modeling and vibration characteristics analysis of flexible-link and flexible-joint space manipulator**. Multibody System Dynamics. [DOI](https://doi.org/10.1007/s11044-017-9611-6) — Aspa034 поз. 131, Aspa035 поз. 5, Aspa036 поз. 19.
+
+- `Aspa092` Zhang, Xuping · Sørensen, Rasmus · Iversen, Mathias Rahbek · Li, Haijie (2018). **Computationally efficient dynamic modeling of robot manipulators with multiple flexible-links using acceleration-based discrete time transfer matrix method**. Robotics and Computer-Integrated Manufacturing. [DOI](https://doi.org/10.1016/j.rcim.2017.06.010) — Aspa042 поз. 27, Aspa034 поз. 96.
+
+- `Aspa093` Mostafa Sayahkarajy · Zaharuddin Mohamed · Ahmad Athif Mohd Faudzi (2016). **Review of modelling and control of flexible-link manipulators**. Proceedings of the Institution of Mechanical Engineers, Part I: Journal of Systems and Control Engineering. [DOI](https://doi.org/10.1177/0959651816642099) — Aspa034 поз. 26, Aspa065 поз. 3, Aspa068 поз. 4.
+
+- `Aspa094` Alandoli, Esmail Ali · Lee, T. S. (2020). **A Critical Review of Control Techniques for Flexible and Rigid Link Manipulators**. Robotica. [DOI](https://doi.org/10.1017/s0263574720000223) — Aspa034 поз. 30, Aspa038 поз. 3, Aspa068 поз. 1.
+
+### Идентификация и профиль балки
+
+- `Aspa095` Suong V. Hoa (1979). **Vibration of a rotating beam with tip mass**. Journal of Sound and Vibration. [DOI](https://doi.org/10.1016/0022-460x(79)90542-x) — Aspa020 поз. 13.
+
+- `Aspa096` Meesala, Vamsi C. · Hajj, Muhammad R. (2019). **Parameter sensitivity of cantilever beam with tip mass to parametric excitation**. Nonlinear Dynamics. [DOI](https://doi.org/10.1007/s11071-019-04760-w) — Aspa023 поз. 30.
+
+- `Aspa097` Lei, Xiangsheng · Wang, Yanfeng · Wang, Xinghua · Lin, Gang · Shi, Shihong (2021). **Revisited on the Free Vibration of a Cantilever Beam with an Asymmetrically Attached Tip Mass**. Mathematical Problems in Engineering. [DOI](https://doi.org/10.1155/2021/8024879) — тематический поиск.
+
+- `Aspa098` Trapero, Juan R. · Sira-Ramírez, Hebertt · Batlle, Vicente Feliu (2007). **A fast on-line frequency estimator of lightly damped vibrations in flexible structures**. Journal of Sound and Vibration. [DOI](https://doi.org/10.1016/j.jsv.2007.07.005) — Aspa009 поз. 19, Aspa011 поз. 11, Aspa012 поз. 27.
+
+- `Aspa099` Elise Kaartinen · Kyle Dunphy · Ayan Sadhu (2022). **LiDAR-Based Structural Health Monitoring: Applications in Civil Infrastructure Systems**. Sensors. [DOI](https://doi.org/10.3390/s22124610) [текст](https://mdpi-res.com/d_attachment/sensors/sensors-22-04610/article_deploy/sensors-22-04610.pdf) **[копия](pdf/Aspa099.pdf)** — Aspa060 поз. 7.
+
+- `Aspa100` Cabaleiro, M. · Riveiro, B. · Arias, P. · Caamaño, J.C. (2015). **Algorithm for beam deformation modeling from LiDAR data**. Measurement. [DOI](https://doi.org/10.1016/j.measurement.2015.08.023) — Aspa099 [127].
+
+- `Aspa101` Beshr, Ashraf A. A. · Alshammari, Talal Obaid · Zaher, Ismail · Shehata, Ashraf G. (2026). **Experimental and analytical geodetic accuracy assessment of terrestrial laser scanning for deformation monitoring under static and dynamic conditions**. Scientific Reports. [DOI](https://doi.org/10.1038/s41598-026-53004-6) [текст](https://www.nature.com/articles/s41598-026-53004-6.pdf) **[копия](pdf/Aspa101.pdf)** — тематический поиск.
+
+- `Aspa102` Jiang, Tao · Zhu, Jing-wen · Xian, Ming-zhao · Li, Dong-sheng (2024). **Shape Reconstruction Method for Monitoring Large Deformed Beam Structures**. Journal of Engineering Mechanics. [DOI](https://doi.org/10.1061/JENMDT.EMENG-7530) — тематический поиск.
+
+- `Aspa103` Schill, Florian · Michel, Chris · Firus, Andrei (2022). **Contactless Deformation Monitoring of Bridges with Spatio-Temporal Resolution: Profile Scanning and Microwave Interferometry**. Sensors. [DOI](https://doi.org/10.3390/s22239562) [текст](https://mdpi-res.com/d_attachment/sensors/sensors-22-09562/article_deploy/sensors-22-09562.pdf) [текст](https://mdpi-res.com/d_attachment/sensors/sensors-22-09562/article_deploy/sensors-22-09562.pdf) — тематический поиск.
+
+- `Aspa104` Florian Schill · Andreas Eichhorn (2019). **Deformation monitoring of railway bridges with a profile laser scanner**. zfv – Zeitschrift für Geodäsie, Geoinformation und Landmanagement. [DOI](https://doi.org/10.12902/zfv-0248-2018) — Aspa103 (Schill и Eichhorn, 2019), Aspa106 (Schill и Eichhorn, 2019).
+
+- `Aspa105` Meyer, Nicholas · Schmid, Lorenz · Wieser, Andreas · Medic, Tomislav (2022). **Vibration monitoring of a bridge using 2D profile laser scanning: Lessons learned from the comparison of two spatio-temporal processing strategies**. Proceedings of the 5th Joint International Symposium on Deformation Monitoring - JISDM 2022. [DOI](https://doi.org/10.4995/JISDM2022.2022.13813) [текст](https://ocs.editorial.upv.es/index.php/JISDM/JISDM2022/paper/download/13813/7602) **[копия](pdf/Aspa105.pdf)** — Aspa103 (Meyer et al.).
+- `Aspa130` Holst, C. · Neuner, H. (2021). **Spatio-Temporal Models for Vibration Monitoring of Elongated Structures Using Profile Laser Scans**. Remote Sensing. [DOI](https://doi.org/10.3390/rs13071369) **[копия](pdf/Aspa130.pdf)** — Aspa105, раздел II.
+
+- `Aspa106` Schill, Florian · Horn, Malte · Moser, Thomas · Lienhart, Werner (2025). **Investigating the precision of remote geodetic sensors for bridge monitoring: a large-scale field study**. 6th Joint International Symposium on Deformation Monitoring. [текст](https://jisdm2025.gik.kit.edu/downloads/JISDM2025_Schill_et_al.pdf) — тематический поиск.
+
+### Наблюдатели и независимые измерения
+
+- `Aspa107` Li, Y.F. · Chen, X.B. (2001). **End-point sensing and state observation of a flexible-link robot**. IEEE/ASME Transactions on Mechatronics. [DOI](https://doi.org/10.1109/3516.951373) — Aspa075 [13].
+
+- `Aspa108` S. Mohammad Tahamipour-Z. · S. Yaqubi · Jouni Mattila (2024). **Computationally Efficient IMU-based Endpoint Position Estimation of a Flexible Manipulator with Transverse and Torsional Displacement Effects**. 2024 IEEE 20th International Conference on Automation Science and Engineering (CASE). [DOI](https://doi.org/10.1109/case59546.2024.10711438) [текст](https://trepo.tuni.fi/bitstream/handle/10024/234587/Computationally_Efficient_IMU-based_Endpoint_Position_Estimation_of_a_Flexible_Manipulator_with_Transverse_and_Torsional_Displacement_Effects.pdf?isAllowed=y&sequence=1) — Aspa085 [20].
+
+- `Aspa109` S. Yaqubi · Jouni Mattila (2025). **Nonlinear Boundary Control and Estimation of Distributed States in a Flexible Manipulator**. International Journal of Robust and Nonlinear Control. [DOI](https://doi.org/10.1002/rnc.7872) — Aspa085 [11].
+
+- `Aspa110` Bascetta, Luca · Rocco, Paolo (2006). **End-point vibration sensing of planar flexible manipulators through visual servoing**. Mechatronics. [DOI](https://doi.org/10.1016/j.mechatronics.2005.11.005) — Aspa044 поз. 10.
+
+- `Aspa111` Mustafa Turki Hussein · Dirk Söffker (2012). **State Variables Estimation of Flexible Link Robot Using Vision Sensor Data**. IFAC Proceedings Volumes. [DOI](https://doi.org/10.3182/20120215-3-at-3016.00034) — Aspa044 поз. 11.
+
+- `Aspa112` Kiang, Chang Tai · Spowage, Andrew · Yoong, Chan Kuan (2015). **Review of Control and Sensor System of Flexible Manipulator**. Journal of Intelligent & Robotic Systems. [DOI](https://doi.org/10.1007/s10846-014-0071-4) — Aspa034 поз. 10, Aspa044 поз. 17, Aspa038 поз. 8.
+
+- `Aspa113` Xu, Yan · Brownjohn, James M. W. (2018). **Review of machine-vision based methodologies for displacement measurement in civil structures**. Journal of Civil Structural Health Monitoring. [DOI](https://doi.org/10.1007/s13349-017-0261-4) — Aspa060 поз. 4.
+
+- `Aspa114` Zheng, Wenhao · Dan, Danhui · Cheng, Wei · Xia, Ye (2019). **Real-time dynamic displacement monitoring with double integration of acceleration based on recursive least squares method**. Measurement. [DOI](https://doi.org/10.1016/j.measurement.2019.04.053) — Aspa060 поз. 10.
+
+- `Aspa115` Štebe, Gašper · Krapež, Peter · Podobnik, Janez · Kogoj, Dušan (2021). **Trajectory tracking of an oscillating movement with a low-cost IMU in geodetic surveying applications**. Measurement. [DOI](https://doi.org/10.1016/j.measurement.2021.109207) — Aspa060 поз. 14.
+
+### Программное движение, обратная связь и стабилизация
+
+- `Aspa116` Cannon, Robert H. · Schmitz, Eric (1984). **Initial Experiments on the End-Point Control of a Flexible One-Link Robot**. The International Journal of Robotics Research. [DOI](https://doi.org/10.1177/027836498400300303) — Aspa034 поз. 51, Aspa010 поз. 6, Aspa056 поз. 4.
+
+- `Aspa117` De Luca, Alessandro · Siciliano, Bruno (1993). **Inversion-Based Nonlinear Control of Robot Arms with Flexible Links**. Journal of Guidance, Control, and Dynamics. [DOI](https://doi.org/10.2514/3.21142) [текст](https://www.diag.uniroma1.it/~labrob/pub/papers/AIAA_JGCD_93.pdf) — Aspa056 поз. 6.
+
+- `Aspa118` De Luca, A. (2000). **Feedforward/feedback laws for the control of flexible robots**. Proceedings of the IEEE International Conference on Robotics and Automation. [DOI](https://doi.org/10.1109/ROBOT.2000.844064) — Aspa062 поз. 13, Aspa038 (De Luca).
+
+- `Aspa119` De Luca, Alessandro (1998). **Stable Inversion Control for Flexible Link Manipulators**. IEEE International Conference on Robotics and Automation. [текст](https://www.diag.uniroma1.it/~labrob/pub/papers/ICRA98_StabInvFlex.pdf) — тематический поиск.
+
+- `Aspa120` De Luca, Alessandro · Panzer, Heiko (2008). **Rest-to-Rest Motion of a One-link Flexible Arm with Smooth Bang-Bang Torque Profile**. International Conference on Motion and Vibration Control. [текст](https://www.diag.uniroma1.it/~labrob/pub/papers/Movic08_R2RLink.pdf) — тематический поиск.
+
+- `Aspa121` Bhattacharjee, Shambo · Kim, Jae Jun · Hudson, Jennifer (2025). **Input Shaping Control of a Flexible Structure for Rest-to-Rest and Non-Rest-to-Rest Maneuvers**. Applied Sciences. [DOI](https://doi.org/10.3390/app15062952) [текст](https://mdpi-res.com/d_attachment/applsci/applsci-15-02952/article_deploy/applsci-15-02952.pdf) **[копия](pdf/Aspa121.pdf)** — тематический поиск.
+
+- `Aspa122` Romano, Marcello · Agrawal, Brij N. · Bernelli-Zazzera, Franco (2002). **Experiments on Command Shaping Control of a Manipulator with Flexible Links**. Journal of Guidance, Control, and Dynamics. [DOI](https://doi.org/10.2514/2.4903) — Aspa075 [19], Aspa121 (Romano).
+
+- `Aspa123` Bruno Siciliano · J. V. R. Prasad · Anthony J. Calise (1992). **Output Feedback Two-Time Scale Control of Multilink Flexible Arms**. Journal of Dynamic Systems, Measurement, and Control. [DOI](https://doi.org/10.1115/1.2896509) — Aspa056 поз. 11.
+
+- `Aspa124` Yunjun Xu · Ritz, E. (2009). **Vision Based Flexible Beam Tip Point Control**. IEEE Transactions on Control Systems Technology. [DOI](https://doi.org/10.1109/tcst.2008.2011890) — Aspa044 поз. 16.
+
+- `Aspa125` Sahu, Umesh Kumar · Patra, Dipti · Subudhi, Bidyadhar (2020). **Vision‐based tip position tracking control of two‐link flexible manipulator**. IET Cyber-Systems and Robotics. [DOI](https://doi.org/10.1049/iet-csr.2019.0035) — Aspa065 поз. 5.
+
+- `Aspa126` Arthur Lismonde · Valentin Sonneville · Olivier Brüls (2019). **A geometric optimization method for the trajectory planning of flexible manipulators**. Multibody System Dynamics. [DOI](https://doi.org/10.1007/s11044-019-09695-z) — Aspa036 поз. 6.
+
+- `Aspa127` Qiu, Zhi-cheng · Zhang, Wen-zheng (2019). **Trajectory planning and diagonal recurrent neural network vibration control of a flexible manipulator using structural light sensor**. Mechanical Systems and Signal Processing. [DOI](https://doi.org/10.1016/j.ymssp.2019.07.014) — Aspa038 поз. 16.
+
+### Терминальные характеристики и повторяемость
+
+- `Aspa128` Mori, Wataru · Ueda, Jun · Ogasawara, Tsukasa (2010). **A 1-d.o.f. Dynamic Pitching Robot That Independently Controls Velocity, Angular Velocity and Direction of a Ball**. Advanced Robotics. [DOI](https://doi.org/10.1163/016918610x493679) — Aspa075 [27].
+
+- `Aspa129` Liu, Yang · Billard, Aude (2024). **Tube Acceleration: Robust Dexterous Throwing Against Release Uncertainty**. IEEE Transactions on Robotics. [DOI](https://doi.org/10.1109/TRO.2024.3386391) [текст](https://darko-project.eu/wp-content/uploads/papers/2024/Tube_Acceleration_Robust_Dexterous_Throwing_Against_Release_Uncertainty.pdf) — тематический поиск.
 
 ## Требуют проверки
 
