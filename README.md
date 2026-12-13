@@ -1,3 +1,11 @@
+# ASPA — диссертация о гибком звене манипулятора
+
+[Начать с обзора проекта](research/OVERVIEW.md) · [Структура глав](research/STRUCTURE.md) · [Список литературы](literature/README.md) · [Работа в тематических чатах](AGENTS.md)
+
+Ветка `dissertation` содержит рабочее оглавление. Для сборки из корня выполните `make dissertation` с XeLaTeX, biblatex-gost и Biber. Рабочие главы находятся в `Dissertation/chapters/`. Файлы `Dissertation/part*.tex` оставлены как примеры.
+
+## Исходный шаблон
+
 LaTeX-шаблон для русской кандидатской диссертации и её автореферата.
 
 ## Особенности

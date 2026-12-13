@@ -15,6 +15,7 @@
 \input{common/styles}    % Стили общие для диссертации и автореферата
 \input{Dissertation/disstyles}           % Стили для диссертации
 \input{Dissertation/userstyles}          % Стили для специфических пользовательских задач
+\newcommand{\ASPAThesis}{1}
 \input{biblio/bibliopreamble}% Настройки библиографии из внешнего файла (там же выбор: встроенная или на основе biblatex)
 
 \input{Dissertation/inclusioncontrol}    % Управление компиляцией отдельных частей диссертации
@@ -23,17 +24,22 @@
 \input{common/renames}                   % Переопределение именований
 
 % Структура диссертации (ГОСТ Р 7.0.11-2011, 4)
-\include{Dissertation/title}           % Титульный лист
-\include{Dissertation/contents}        % Оглавление
-\include{Dissertation/introduction}    % Введение
-\include{Dissertation/part1}           % Глава 1
-\include{Dissertation/part2}           % Глава 2
-\include{Dissertation/part3}           % Глава 3
-\include{Dissertation/conclusion}      % Заключение
-\include{Dissertation/acronyms}        % Список сокращений и условных обозначений
-\include{Dissertation/dictionary}      % Словарь терминов
-\include{Dissertation/references}      % Список литературы
-\include{Dissertation/lists}           % Списки таблиц и изображений (иллюстративный материал)
-\include{Dissertation/appendix}        % Приложения
-
+% Рабочее оглавление. Реквизиты титульного листа ещё не утверждены.
+\begin{center}
+{\large Рабочий план диссертации\par}
+\medskip
+{\bfseries Управление движением гибкого звена манипулятора при заданных терминальных условиях\par}
+\end{center}
+\input{Dissertation/contents}
+\chapter*{Введение}
+\addcontentsline{toc}{chapter}{Введение}
+Цель исследования --- разработать и экспериментально проверить метод управления движением гибкого звена, обеспечивающий заданные положение и скорость его свободного конца в фиксированный момент времени при ограничениях привода. Прикладная задача --- бросок объекта.
+\include{Dissertation/chapters/ch1}
+\include{Dissertation/chapters/ch2}
+\include{Dissertation/chapters/ch3}
+\include{Dissertation/chapters/ch4}
+\include{Dissertation/chapters/ch5}
+\chapter*{Заключение}
+\addcontentsline{toc}{chapter}{Заключение}
+\include{Dissertation/references}
 \end{document}
