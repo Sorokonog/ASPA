@@ -312,7 +312,7 @@
 - `Aspa142` Futami, Kyura, Hara (1983). **Vibration Absorption Control of Industrial Robots by Acceleration Feedback**. [DOI](https://doi.org/10.1109/TIE.1983.356741)
 - `Aspa143` Book, Maizza-Neto, Whitney (1975). **Feedback Control of Two Beam, Two Joint Systems With Distributed Flexibility**. [DOI](https://doi.org/10.1115/1.3426959) · [PDF](https://repository.gatech.edu/server/api/core/bitstreams/2afc6b0f-40db-40e7-a136-53fda0371041/content)
 - `Aspa144` Uchiyama (1975). **人工の手の制御アルゴリズム構成法と動的制御モード**. [DOI](https://doi.org/10.3951/biomechanisms.3.172)
-- `Aspa145` Izumi, Ekumoto (1990). **A Hammering Robot using a Flexible Link**. [PDF](https://petit.lib.yamaguchi-u.ac.jp/18040/files/151637)
+- `Aspa145` Izumi, Ekumoto (1996). **Modeling of a Flexible Arm used in a Hammering Robot and its Application**. [PDF](https://petit.lib.yamaguchi-u.ac.jp/18040/files/151637)
 
 ## Требуют проверки
 
