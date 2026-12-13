@@ -1,6 +1,6 @@
 # Сводный список литературы
 
-[Таблица цитирования](CITATIONS.tsv) · 130 работ · 20 PDF. Первый проход охватывает прежние обсуждения. Второй включает библиографии и тематический поиск. [Карта покрытия](COVERAGE.md).
+[Таблица цитирования](CITATIONS.tsv) · 143 работы · 20 PDF. Первый проход охватывает прежние обсуждения. Второй включает библиографии и тематический поиск. [Карта покрытия](COVERAGE.md).
 
 Первая сверка, 13 декабря 2026 г. Код слева совпадает с ключом BibLaTeX. В каждой группе работа указана один раз. [Сомнительные записи и другие упоминания](#требуют-проверки) идут отдельно.
 
@@ -295,6 +295,24 @@
 - `Aspa131` Zentgraf, P. (2023). **Non-Rest to non-Rest Reference Slews for Agile Imaging Satellites With LQ-minimized Angular Momentum**. AIAA SCITECH. [DOI](https://doi.org/10.2514/6.2023-2173) · [Текст](https://www.th-rosenheim.de/fileadmin/fakultaeten/ing/Bilder/01_Fakultaet_allgemein/Mitarbeiter-Innen/Prof._Dr.-Ing._Peter_Zentgraf__M.Sc/Veroeffentlichungen/NonRestToNonRestReferenceSlews_Zentgraf_SciTech_Jan2023.pdf). Методическая аналогия по параметризации краевых условий.
 
 - `Aspa132` Izumi, T., Hitaka, Y. (1993). **Control of a Hitting Velocity and Direction for a Hammering Robot Using a Flexible Link**. Journal of the Robotics Society of Japan, 11(3), 436–443. [DOI](https://doi.org/10.7210/jrsj.11.436) · [PDF на японском](https://www.jstage.jst.go.jp/article/jrsj1983/11/3/11_3_436/_pdf/-char/ja) · [Разбор](07_throwing.md#контактная-операция).
+
+## Гибкое звено в контактных операциях и смежные работы
+
+[Все 15 ссылок из Aspa132 и развитие темы](IZUMI.md).
+
+- `Aspa133` Izumi, Hitaka, Ito, Nakaoka (1995). **Continuous Hitting by a Robot with a Flexible Link Hammer**. [DOI](https://doi.org/10.7210/jrsj.13.971) · [PDF](https://www.jstage.jst.go.jp/article/jrsj1983/13/7/13_7_971/_pdf/-char/ja)
+- `Aspa134` Hitaka, Izumi (1995). **A Continuous Hitting to an Object with an Unknown Coefficient of Rebound by a Flexible Link Hammer Using Neural Networks**. [DOI](https://doi.org/10.1541/ieejeiss1987.115.9_1086) · [PDF](https://www.jstage.jst.go.jp/article/ieejeiss1987/115/9/115_9_1086/_pdf/-char/ja)
+- `Aspa135` Hitaka, Izumi (1996). **Hitting in a Gravitational Field by a Robot with a Mode-Controlled Flexible Link Hammer**. [DOI](https://doi.org/10.1299/kikaic.62.1510) · [PDF](https://www.jstage.jst.go.jp/article/kikaic1979/62/596/62_596_1510/_pdf/-char/ja)
+- `Aspa136` Fukuda, Arakawa (1987). **Control of Flexible Robotic Arms : 2nd Report, Modelling and Basic Control Characteristics of Second Degree-of-Freedom Coupling System**. [DOI](https://doi.org/10.1299/kikaic.53.954) · [PDF](https://www.jstage.jst.go.jp/article/kikaic1979/53/488/53_488_954/_pdf/-char/ja)
+- `Aspa137` Sakawa, Matsuno (1986). **Modeling and Control of Flexible Arms**. [DOI](https://doi.org/10.11499/sicejl1962.25.64) · [PDF](https://www.jstage.jst.go.jp/article/sicejl1962/25/1/25_1_64/_pdf/-char/ja)
+- `Aspa138` Hashimoto, Harashima (1988). **Control Methods for Vibration Surpressing of Flexible Arms**. [DOI](https://doi.org/10.7210/jrsj.6.5_443) · [PDF](https://www.jstage.jst.go.jp/article/jrsj1983/6/5/6_5_443/_pdf/-char/ja)
+- `Aspa139` Uchiyama (1988). **Compensability of Flexible Arms**. [DOI](https://doi.org/10.7210/jrsj.6.5_455) · [PDF](https://www.jstage.jst.go.jp/article/jrsj1983/6/5/6_5_455/_pdf/-char/ja)
+- `Aspa140` Asada, Ma (1988). **Trajectory Control and Inverse Dynamics of Flexible Robot Arms**. [DOI](https://doi.org/10.7210/jrsj.6.5_448) · [PDF](https://www.jstage.jst.go.jp/article/jrsj1983/6/5/6_5_448/_pdf/-char/ja)
+- `Aspa141` Suzuki, Yoshikawa (1986). **Inspection Robots in Construction Works**. [DOI](https://doi.org/10.7210/jrsj.4.544) · [PDF](https://www.jstage.jst.go.jp/article/jrsj1983/4/5/4_5_544/_pdf/-char/ja)
+- `Aspa142` Futami, Kyura, Hara (1983). **Vibration Absorption Control of Industrial Robots by Acceleration Feedback**. [DOI](https://doi.org/10.1109/TIE.1983.356741)
+- `Aspa143` Book, Maizza-Neto, Whitney (1975). **Feedback Control of Two Beam, Two Joint Systems With Distributed Flexibility**. [DOI](https://doi.org/10.1115/1.3426959) · [PDF](https://repository.gatech.edu/server/api/core/bitstreams/2afc6b0f-40db-40e7-a136-53fda0371041/content)
+- `Aspa144` Uchiyama (1975). **人工の手の制御アルゴリズム構成法と動的制御モード**. [DOI](https://doi.org/10.3951/biomechanisms.3.172)
+- `Aspa145` Izumi, Ekumoto (1990). **A Hammering Robot using a Flexible Link**. [PDF](https://petit.lib.yamaguchi-u.ac.jp/18040/files/151637)
 
 ## Требуют проверки
 

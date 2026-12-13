@@ -31,7 +31,7 @@ def sources():
     for entry in (ROOT / "references.bib").read_text(encoding="utf-8").split("@"):
         key = re.match(r"\w+\{(Aspa\d+),", entry)
         link = re.search(r"url = \{(https://[^}]+)\}", entry)
-        if key and link and re.search(r"(?:\.pdf|/_pdf(?:/-char/ja)?|/pdf(?:/[^?]+)?)(?:[?#]|$)", link[1], re.I):
+        if key and link and re.search(r"(?:petit\.lib\.yamaguchi-u\.ac\.jp/\d+/files/\d+|repository\.gatech\.edu/server/api/core/bitstreams/[\da-f-]+/content|\.pdf|/_pdf(?:/-char/ja)?|/pdf(?:/[^?]+)?)(?:[?#]|$)", link[1], re.I):
             yield key[1], link[1]
 
 
