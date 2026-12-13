@@ -1,6 +1,6 @@
 # Сводный список литературы
 
-[Таблица цитирования](CITATIONS.tsv) · 143 работы · 20 PDF. Первый проход охватывает прежние обсуждения. Второй включает библиографии и тематический поиск. [Карта покрытия](COVERAGE.md).
+[Таблица цитирования](CITATIONS.tsv) · 172 работы · 20 PDF. Первый проход охватывает прежние обсуждения. Второй включает библиографии и тематический поиск. [Карта покрытия](COVERAGE.md).
 
 Первая сверка, 13 декабря 2026 г. Код слева совпадает с ключом BibLaTeX. В каждой группе работа указана один раз. [Сомнительные записи и другие упоминания](#требуют-проверки) идут отдельно.
 
@@ -153,7 +153,7 @@
 
 - `Aspa073` (Ч) Бербюк, В. Е. (1987). **Оптимизация управляемых вращений твердого тела с упругим стержнем с помощью первых интегралов свободной системы**. Известия АН СССР. Механика твердого тела. [текст](https://mtt.ipmnet.ru/files/1987/1987-3/mtt1987_n3_p8-16.pdf)
 
-- `Aspa055` (Ч) Krmer, Maximilian · Muster, Freia I. · Rsmann, Christoph · Bertram, Torsten (2020). **Elasticity-Aware Online Motion Optimization for Link-Elastic Manipulators**. IFAC-PapersOnLine. [DOI](https://doi.org/10.1016/j.ifacol.2020.12.2715)
+- `Aspa055` (Ч) Krämer, Maximilian · Muster, Freia I. · Rösmann, Christoph · Bertram, Torsten (2020). **Elasticity-Aware Online Motion Optimization for Link-Elastic Manipulators**. IFAC-PapersOnLine. [DOI](https://doi.org/10.1016/j.ifacol.2020.12.2715)
 
 - `Aspa004` (Ч) Krämer, Maximilian · Rösmann, Christoph · Hoffmann, Frank · Bertram, Torsten (2021). **An optimization-based approach for elasticity-aware trajectory planning of link-elastic manipulators**. Mechatronics. [DOI](https://doi.org/10.1016/j.mechatronics.2021.102523)
 
@@ -313,6 +313,51 @@
 - `Aspa143` Book, Maizza-Neto, Whitney (1975). **Feedback Control of Two Beam, Two Joint Systems With Distributed Flexibility**. [DOI](https://doi.org/10.1115/1.3426959) · [PDF](https://repository.gatech.edu/server/api/core/bitstreams/2afc6b0f-40db-40e7-a136-53fda0371041/content)
 - `Aspa144` Uchiyama (1975). **人工の手の制御アルゴリズム構成法と動的制御モード**. [DOI](https://doi.org/10.3951/biomechanisms.3.172)
 - `Aspa145` Izumi, Ekumoto (1996). **Modeling of a Flexible Arm used in a Hammering Robot and its Application**. [PDF](https://petit.lib.yamaguchi-u.ac.jp/18040/files/151637)
+
+## Япония и TU Dortmund
+
+[Хронология, источники и границы сопоставления](SCHOOLS.md). Статус проверки и связь докладов с журнальными версиями указаны в разборе.
+
+### Izumi и Hitaka
+
+- `Aspa146` Izumi, Hitaka (1992). **Control of Impact for a Hammering Robot Using a Flexible Link**. IMACS/SICE International Symposium on Robotics, Mechatronics and Manufacturing Systems.
+- `Aspa147` Izumi, Hitaka (1993). **Control of a Flexible Link Hammer for a Hammering Robot**. IFAC Proceedings Volumes. [DOI](https://doi.org/10.1016/S1474-6670(17)48591-0)
+- `Aspa148` Izumi, Hitaka (1993). **Control of a Flexible Link Hammer in a Gravitational Field and Its Application to a Home Robot Tapping Human Shoulders**. IEEE/RSJ IROS.
+- `Aspa149` Izumi, Hitaka (1994). **Consideration for a Hitting Velocity Vector of a Flexible Link Hammer and Its Application to a Nailing by a Robot**. Journal of the Robotics Society of Japan. [DOI](https://doi.org/10.7210/jrsj.12.99) · [PDF](https://www.jstage.jst.go.jp/article/jrsj1983/12/1/12_1_99/_pdf/-char/ja)
+- `Aspa150` Hitaka, Izumi (1994). **Continuous Hitting by a Flexible Link Hammer with Neural Networks Generating Input Pattern**. 9th Korea Automatic Control Conference.
+- `Aspa151` Izumi, Hitaka (1994). **Hitting under Gravity by a Robot with a Flexible Link Hammer**. Japan Industry Applications Society Conference.
+- `Aspa152` Hitaka, Izumi (1995). **Minimum Energy Driving a Flexible Link Hammer Using Neural Networks**. IEEE/RSJ IROS. [DOI](https://doi.org/10.1109/IROS.1995.525903)
+- `Aspa153` Izumi, Hitaka (1997). **Hitting from Any Direction in 3-D Space by a Robot with a Flexible Link Hammer**. IEEE Transactions on Robotics and Automation. [DOI](https://doi.org/10.1109/70.563651)
+- `Aspa154` Hitaka, Izumi (1997). **Application of a Flexible Link with Mode Control by Optimal Regulators to a Hammer Robot**. 宇部工業高等専門学校研究報告. [PDF](https://ypir.lib.yamaguchi-u.ac.jp/un/503/files/142939)
+- `Aspa155` Izumi, Zhou, Hitaka (1998). **Hitting Robot with a Flexible Link Hammer**. Third International Symposium on Artificial Life and Robotics.
+
+### Быстрые движения и наблюдение
+
+- `Aspa156` Hoshino, Kobayashi, Yamada (2005). **Vibration Control Using a State Observer that Considers Disturbances of a Golf Swing Robot**. JSME International Journal Series C. [DOI](https://doi.org/10.1299/jsmec.48.60) · [PDF](https://www.jstage.jst.go.jp/article/jsmec/48/1/48_1_60/_pdf/-char/ja)
+- `Aspa157` Hoshino, Kobayashi (2008). **Shock and Vibration Control of a Golf-Swing Robot at Impacting the Ball**. Journal of System Design and Dynamics. [DOI](https://doi.org/10.1299/jsdd.2.1069) · [PDF](https://www.jstage.jst.go.jp/article/jsdd/2/5/2_5_1069/_pdf/-char/ja)
+- `Aspa158` Yin, Kobayashi, Hoshino, Emaru (2011). **Modeling and Vibration Analysis of Flexible Robotic Arm under Fast Motion in Consideration of Nonlinearity**. Journal of System Design and Dynamics. [DOI](https://doi.org/10.1299/jsdd.5.909) · [PDF](https://www.jstage.jst.go.jp/article/jsdd/5/5/5_5_909/_pdf/-char/ja)
+- `Aspa172` Yin, Kobayashi, Hoshino, Emaru (2011). **Decomposed Dynamic Control for Flexible Manipulator in Consideration of Nonlinearity -- Flexible Dynamic Control**. Journal of System Design and Dynamics. [DOI](https://doi.org/10.1299/jsdd.5.219) · [PDF](https://www.jstage.jst.go.jp/article/jsdd/5/2/5_2_219/_pdf/-char/ja)
+- `Aspa159` Maruyama, Xu, Ming, Shimojo (2006). **Motion Control of Ultra-High-Speed Manipulator with a Flexible Link Based on Dynamically Coupled Driving**. Journal of Robotics and Mechatronics. [DOI](https://doi.org/10.20965/jrm.2006.p0598)
+
+### Управляемость колебаний
+
+- `Aspa160` Konno, Uchiyama, Kito, Murakami (1996). **Configuration-Dependent Vibration Controllability of Flexible Arm Manipulators**. Transactions of the Society of Instrument and Control Engineers. [DOI](https://doi.org/10.9746/sicetr1965.32.78) · [PDF](https://www.jstage.jst.go.jp/article/sicetr1965/32/1/32_1_78/_pdf/-char/ja)
+- `Aspa161` Konno, Uchiyama, Murakami (1997). **Configuration-Dependent Vibration Controllability of Flexible-Link Manipulators**. The International Journal of Robotics Research. [DOI](https://doi.org/10.1177/027836499701600409)
+
+### TU Dortmund
+
+- `Aspa162` Franke, Malzahn, Nierobisch, Hoffmann, Bertram (2009). **Vibration Control of a Multi-Link Flexible Robot Arm with Fiber-Bragg-Grating Sensors**. IEEE ICRA. [DOI](https://doi.org/10.1109/ROBOT.2009.5152297)
+- `Aspa163` Phung, Malzahn, Hoffmann, Bertram (2011). **Data Based Kinematic Model of a Multi-Flexible-Link Robot Arm for Varying Payloads**. IEEE ROBIO. [DOI](https://doi.org/10.1109/ROBIO.2011.6181460)
+- `Aspa164` Malzahn, Phung, Hoffmann, Bertram (2011). **Vibration Control of a Multi-Flexible-Link Robot Arm under Gravity**. IEEE ROBIO.
+- `Aspa165` Malzahn, Phung, Hoffmann, Bertram (2012). **Bildbasierte Regelung eines gliedelastischen Roboterarms mit einem RGB-D-Sensor**. at -- Automatisierungstechnik. [DOI](https://doi.org/10.1524/auto.2012.0992)
+- `Aspa166` Malzahn (2014). **Modeling and Control of Multi-Elastic-Link Robots under Gravity: From Oscillation Damping and Position Control to Physical Interaction**. TU Dortmund. [PDF](https://eldorado.tu-dortmund.de/server/api/core/bitstreams/a3bccd85-3471-48ab-badb-21a49894e819/content)
+- `Aspa167` Malzahn, Bertram (2014). **MERIt -- A Multi-Elastic-Link Robot Identification Dataset**. TU Dortmund, RST. [PDF](https://rst.etit.tu-dortmund.de/storages/rst-etit/r/Media_Forschung/Robotik/Leichtbau/Downloads/MERIt_Documentation.pdf)
+- `Aspa168` John, Malzahn, Bertram (2017). **Controllability and Accessibility of Vibrations in Multiple Planes on Link-Elastic Robot Arms**. IEEE ROBIO. [DOI](https://doi.org/10.1109/ROBIO.2017.8324628)
+- `Aspa169` John, Malzahn, Bertram (2018). **Vergleich von Steuerbarkeitsmetriken anhand eines strukturelastischen Roboterarms mit mehreren Schwingungsebenen**. IFToMM D-A-CH. [DOI](https://doi.org/10.17185/duepublico/45336) · [PDF](https://duepublico2.uni-due.de/servlets/MCRFileNodeServlet/duepublico_derivate_00044744/IFToMM_D-A-CH_2018_paper_23.pdf)
+- `Aspa170` Muster, Malzahn, Bertram (2019). **Exploiting Controllability for Vibration Damping in Multiple Planes of Link-Elastic Robot Arms**. IEEE ICM. [DOI](https://doi.org/10.1109/ICMECH.2019.8722950)
+- `Aspa171` Muster, Krämer, Bertram (2020). **Trajektorienplanung für einen strukturelastischen Leichtbauroboter mit mehreren Schwingungsebenen**. IFToMM D-A-CH. [DOI](https://doi.org/10.17185/duepublico/71195) · [PDF](https://duepublico2.uni-due.de/servlets/MCRFileNodeServlet/duepublico_derivate_00071257/IFToMM_D-A-CH_2020_paper_15.pdf)
+- `Aspa173` Malzahn, Phung, Bertram (2012). **A Multi-Link-Flexible Robot Arm Catching Thrown Balls**. 7th German Conference on Robotics.
+- `Aspa174` Malzahn (2008). **Modellierung und Regelung eines mehrgliedrigen elastischen Roboterarms**. TU Dortmund.
 
 ## Требуют проверки
 
