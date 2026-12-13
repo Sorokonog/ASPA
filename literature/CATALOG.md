@@ -229,7 +229,7 @@
 
 - `Aspa102` Jiang, Tao · Zhu, Jing-wen · Xian, Ming-zhao · Li, Dong-sheng (2024). **Shape Reconstruction Method for Monitoring Large Deformed Beam Structures**. Journal of Engineering Mechanics. [DOI](https://doi.org/10.1061/JENMDT.EMENG-7530) — тематический поиск.
 
-- `Aspa103` Schill, Florian · Michel, Chris · Firus, Andrei (2022). **Contactless Deformation Monitoring of Bridges with Spatio-Temporal Resolution: Profile Scanning and Microwave Interferometry**. Sensors. [DOI](https://doi.org/10.3390/s22239562) [текст](https://mdpi-res.com/d_attachment/sensors/sensors-22-09562/article_deploy/sensors-22-09562.pdf) [текст](https://mdpi-res.com/d_attachment/sensors/sensors-22-09562/article_deploy/sensors-22-09562.pdf) — тематический поиск.
+- `Aspa103` Schill, Florian · Michel, Chris · Firus, Andrei (2022). **Contactless Deformation Monitoring of Bridges with Spatio-Temporal Resolution: Profile Scanning and Microwave Interferometry**. Sensors. [DOI](https://doi.org/10.3390/s22239562) [текст](https://mdpi-res.com/d_attachment/sensors/sensors-22-09562/article_deploy/sensors-22-09562.pdf) — тематический поиск.
 
 - `Aspa104` Florian Schill · Andreas Eichhorn (2019). **Deformation monitoring of railway bridges with a profile laser scanner**. zfv – Zeitschrift für Geodäsie, Geoinformation und Landmanagement. [DOI](https://doi.org/10.12902/zfv-0248-2018) — Aspa103 (Schill и Eichhorn, 2019), Aspa106 (Schill и Eichhorn, 2019).
 
