@@ -1,5 +1,7 @@
 # ASPA — диссертация о гибком звене манипулятора
 
+[Рабочий текст по фрагментам](drafts/PLAN.md) · [Принципы редактуры](drafts/STYLE.md)
+
 [Начать с обзора проекта](research/OVERVIEW.md) · [Структура глав](research/STRUCTURE.md) · [Список литературы](literature/README.md) · [Работа в тематических чатах](AGENTS.md)
 
 Ветка `dissertation` содержит рабочее оглавление. Для сборки из корня выполните `make dissertation` с XeLaTeX, biblatex-gost и Biber. Рабочие главы находятся в `Dissertation/chapters/`. Файлы `Dissertation/part*.tex` оставлены как примеры.
