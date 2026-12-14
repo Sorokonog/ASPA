@@ -1,9 +1,11 @@
 """Reading copy, independent of the thesis template. Run from repository root.
-Requires Pandoc 3, Python lxml and LibreOffice. Pass a chapter number.
+Requires Pandoc 3, Python lxml, PyMuPDF and LibreOffice. Pass a chapter number.
 """
 import re
 import subprocess
 import sys
+import tempfile
+import fitz
 from pathlib import Path
 from lxml import html
 
@@ -65,7 +67,6 @@ for link in doc.xpath('//a[starts-with(@href,"#")]/@href'):
 (out/f'ch{n}.html').write_bytes(html.tostring(doc,encoding='utf-8',doctype='<!doctype html>'))
 
 # Pandoc's DOCX writer needs explicit equation numbers for LaTeX input.
-import tempfile
 numbers = {key:f'({n}.{i})' for i,key in enumerate(re.findall(
     r'\\begin\{equation\}\s*\\label\{([^}]+)\}',src),1)}
 def number(match):
@@ -80,3 +81,9 @@ with tempfile.TemporaryDirectory() as tmp:
         '-o',str(path)],input=src,text=True,check=True)
     subprocess.run(['soffice','-env:UserInstallation='+Path(tmp).as_uri()+'/profile',
         '--headless','--convert-to','pdf','--outdir',str(out),str(path)],check=True)
+    with fitz.open(out/f'ch{n}.pdf') as pdf:
+        for page in pdf:
+            num = str(page.number + 1)
+            x = (page.rect.width - fitz.get_text_length(num,fontname='tiro',fontsize=11))/2
+            page.insert_text((x,page.rect.height-31),num,fontname='tiro',fontsize=11)
+        pdf.save(out/f'ch{n}-numbered.pdf')
