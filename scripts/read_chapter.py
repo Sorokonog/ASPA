@@ -15,7 +15,7 @@ out.mkdir(exist_ok=True)
 src = Path(f'Dissertation/chapters/ch{n}.tex').read_text()
 title = re.search(r'\\chapter\{([^}]+)',src)[1]
 body = subprocess.check_output([
-    'pandoc','-f','latex','-t','html','--mathml','--wrap=none','--citeproc',
+    'pandoc','-f','latex','-t','html','--mathml','--wrap=none','--citeproc','--csl=scripts/reading.csl',
     '--bibliography=literature/references.bib','-M','link-citations=true',
     '-M','lang=ru','-M','reference-section-title=Литература',
 ], input=src,text=True)
@@ -76,7 +76,7 @@ for key,num in numbers.items():
     src = src.replace(r'\eqref{'+key+'}',num)
 with tempfile.TemporaryDirectory() as tmp:
     path = Path(tmp)/f'ch{n}.docx'
-    subprocess.run(['pandoc','-f','latex','--citeproc','--bibliography=literature/references.bib',
+    subprocess.run(['pandoc','-f','latex','--citeproc','--csl=scripts/reading.csl','--bibliography=literature/references.bib',
         '-M','lang=ru','-M','reference-section-title=Литература','--number-sections',
         '-o',str(path)],input=src,text=True,check=True)
     subprocess.run(['soffice','-env:UserInstallation='+Path(tmp).as_uri()+'/profile',

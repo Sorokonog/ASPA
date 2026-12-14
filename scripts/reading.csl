@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<style xmlns="http://purl.org/net/xbiblio/csl" version="1.0" class="in-text" default-locale="ru-RU">
+  <info><title>ASPA — версия для чтения</title><id>https://github.com/Sorokonog/ASPA/reading</id><updated>2026-12-14T00:00:00Z</updated></info>
+  <citation collapse="citation-number">
+    <sort><key variable="citation-number"/></sort>
+    <layout prefix="[" suffix="]" delimiter=", ">
+      <text variable="citation-number"/>
+      <group prefix=", " delimiter=" "><text value="с."/><text variable="locator"/></group>
+    </layout>
+  </citation>
+  <bibliography>
+    <layout suffix=".">
+      <text variable="citation-number" prefix="[" suffix="] "/>
+      <group delimiter=". ">
+        <names variable="author"><name initialize-with=". " name-as-sort-order="all" sort-separator=" " /></names>
+        <text variable="title"/>
+        <text variable="container-title" font-style="italic"/>
+        <text variable="publisher"/>
+        <date variable="issued"><date-part name="year"/></date>
+        <group delimiter=", "><group><text variable="volume"/><text variable="issue" prefix="(" suffix=")"/></group><text variable="page"/></group>
+        <choose><if variable="DOI"><text variable="DOI" prefix="https://doi.org/"/></if><else><text variable="URL"/></else></choose>
+      </group>
+    </layout>
+  </bibliography>
+</style>
